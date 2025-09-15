@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bashari Construction & Trading Company</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      background-color: #f4f4f4;
+    }
+    header {
+      background-color: #333;
+      color: #fff;
+      padding: 20px 0;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: #fff;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #555;
+    }
+    section {
+      padding: 20px;
+      background-color: #fff;
+      margin: 20px;
+      border-radius: 8px;
+    }
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bashari Construction & Trading Company</h1>
+    <p>Building Trust, One Project at a Time</p>
+  </header>
+
+  <nav>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded in [Year], Bashari Construction & Trading Company has grown into a trusted name in the industry. Our team of engineers, architects, and project managers bring decades of experience to every job.</p>
+    <p><strong>Mission:</strong> Deliver reliable, sustainable, and innovative construction and trading services that exceed client expectations.</p>
+    <p><strong>Vision:</strong> Transform Egypt’s infrastructure and commercial landscape.</p>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Residential & Commercial Construction</li>
+      <li>Renovation & Remodeling</li>
+      <li>Project Management</li>
+      <li>Import & Export of Construction Materials</li>
+      <li>Consulting & Engineering Solutions</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Featured Projects</h2>
+    <ul>
+      <li>New Cairo Residential Complex</li>
+      <li>Downtown Office Tower Renovation</li>
+      <li>Luxor Heritage Restoration Project</li>
+    </ul>
+    <p>[Add images or project descriptions here]</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> [Your Office Location]</p>
+    <p><strong>Email:</strong> info@bashariconstruction.com</p>
+    <p><strong>Phone:</strong> +20 [Your Number]</p>
+    <p><strong>WhatsApp:</strong> [Optional]</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Bashari Construction & Trading Company. All rights reserved.</p>
+    <p>Follow us on 
+      <a href="#" style="color: #fff;">LinkedIn</a> | 
+      <a href="#" style="color: #fff;">Facebook</a> | 
+      <a href="#" style="color: #fff;">Instagram</a>
+    </p>
+  </footer>
+
+</body>
+</html>
